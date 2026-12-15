@@ -10,6 +10,13 @@ To use one of the binaries from this repository without installing the Magisk mo
 
 The changelog for the files in the repository is in the file <a href="./CHANGELOG">CHANGELOG</a>
 
+The ZIP file with the Magisk Module is on the release page, the filename is **DebugTools_<module_version>.zip**, for example: **DebugTools_9.3.4.20.zip**
+
+To create a ZIP file with the Magisk Module you can also download the repository and execute the script **create_zip.sh** in the directory with the files from this repository.
+
+Or you fork this GitHub repository and use the GitHub Action "Release" to create a new release
+
+
 # Binaries and scripts in this repository and in the Magisk Module
 
 As of **15.12.2026** the repository contains these binaries and scripts:
