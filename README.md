@@ -101,7 +101,7 @@ The binaries in this GitHub repository are:
 |sqlite3|	binary|	3.53.4|	process sqlite3 databases |	
 |strace|	binary|	7.3|	trace system calls and signals|
 |strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files and executables |
-|sudo|	script||wrapper script for 'su -c "$@" '|	
+|sudo|	script||wrapper script for 'su -c [command]'|	
 |swapon|	binary|	BinUtils 2.42.1|	Enable devices and files for paging and swapping | 	
 |tcpdump|	binary|	4.99.1|	dump traffic on a network | 
 |tmux|	binary|	3.8a|	screen multiplexer ; see the <a href="#tmux">details below</a> |
