@@ -1,10 +1,16 @@
+# Magisk Module with Debug Tools
 
 This repository contains the scripts and executables to trouble shoot issues in Android and all other necessary files for the Magisk module with **DebugTools**.
 
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only.
+ 
+The binaries from the Magisk Module are installed in the directory **/system/usr/bin** and for most of them there is a symbolic link in the directory **/system/bin**.
 
 To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory **/data/local/tmp** or any other writable directory with execute permissions enabled.
 
+# Binaries and scripts in this repository and in the Magisk Module
+
+As of **15.12.2026** the Magisk Module contains these binaries and scripts:
 
 The binaries in this GitHub repository are:
 
@@ -14,6 +20,7 @@ The binaries in this GitHub repository are:
 |7zz_static_26.06|	binary|	26.06|compress or decompress files <br>	this is a statically linked binary |
 |ar|	binary|	BinUtils 2.45.50|create, modify, and extract from archives (*.a) |
 |as|	binary|	BinUtils 2.45.50 | an assembler |	
+|avc2inject| binary | 1.0.0 |a simple program to convert **avc: denied** messages for SELinux violations to magiskpolicy or inject-policy commands
 |bash|	binary|	5.2.37(3)| | This is a statically linked binary <br> The symbolic link in /system/bin for this bash binary is sbash.|
 |bat|	binary|	0.27.0|	a replacement for bat written in Rust|
 |bgrep|	binary|	0.3|	grep for binary files|	
@@ -104,31 +111,12 @@ The binaries in this GitHub repository are:
 |xcp|	binary|	0.24.8|	a companion for the cp command |
 |zramctl|	binary|	zramctl from util-linux 2.42.1 (android-1)|	|	see [this guide](http://bnsmb.de/My_HowTos_for_Android.html#How_to_use_a_compressed_zram_device_as_swap_device_in_Android) for the documentation for zramctl |
 
-------
-**Notes**
+## Notes
 
 Keep in mind, that **statically linked binaries** in Android can NOT use hostname resolution via DNS.
 
 
-To use one of the binaries from **util-linux** package that is already part of the standard Android OS, use either the fully qualified path, e.g.
-```
-/system/usr/bin/mount
-```
-or the symbolic link with special name for the binary:
-```
-ASUS_I006D:/ $ date
-Sat Oct  3 20:46:54 CEST 2026
-ASUS_I006D:/ $
 
-ASUS_I006D:/ $  ls -l /system/bin/*linux_utils 
-lrwxrwxrwx 1 root root 15 1970-01-20 14:55 /system/bin/chrt.linux_utils -> ../usr/bin/chrt
-lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/dmesg.linux_utils -> ../usr/bin/dmesg
-lrwxrwxrwx 1 root root 18 1970-01-20 14:55 /system/bin/losetup.linux_utils -> ../usr/bin/losetup
-lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/mount.linux_utils -> ../usr/bin/mount
-lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/swapon.linux_utils -> ../usr/bin/swapon
-lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/umount.linux_utils -> ../usr/bin/umount
-ASUS_I006D:/ $
-``` 
 
 Tools for troubleshooting network issues are available in the [Magisk Module with Network Tools](http://bnsmb.de/Magisk_Modules.html#Documentation_for_the_Magisk_Module_with_the_network_tools).
 
@@ -136,11 +124,28 @@ Further scripts for maintaining Android are available in the [Magisk Module with
 
 -----
 
-**Details**
+# Details for some of the tools
 
 ----
+## procs
 
-**<a name=tmux>tmux</a>**
+<a name=procps></a>
+
+The executables from **procps** are in the directory **/system/usr/procps-3.3.17** after installing the Magisk module:
+```
+[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ date
+Sun Sep  6 10:07:40 AM CEST 2026
+[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+
+[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ ls system/usr/procps-3.3.17/
+free  kill  pgrep  pidof  pkill  pmap  ps  pwait  pwdx  slabtop  sysctl  tload  top  uptime  vmstat  w  watch
+[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+```
+
+----
+## tmux
+
+<a name=tmux></a>
 
 If using **tmux** without the Magisk Module you must correct the SELinux policies manually to allow the user shell to run **tmux**.
 Without these changes root access is required to run **tmux** in adb sessions.
@@ -173,27 +178,39 @@ The **tmux** binary creates the sockets in
 Note that hostname resolution via DNS does not work in **tmux** session if the statically linked tmux binary is used.
 
 ----
-**<a name=procps>procs</a>**
+## util-linux
 
-The executables from **procps** are in the directory **/system/usr/procps-3.3.17** after installing the Magisk module:
-```
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ date
-Sun Sep  6 10:07:40 AM CEST 2026
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+<a name=util-linux></a>
 
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ ls system/usr/procps-3.3.17/
-free  kill  pgrep  pidof  pkill  pmap  ps  pwait  pwdx  slabtop  sysctl  tload  top  uptime  vmstat  w  watch
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+To use one of the binaries from **util-linux** package that is already part of the standard Android OS, use either the fully qualified path, e.g.
 ```
+/system/usr/bin/mount
+```
+or the symbolic link with special name for the binary:
+```
+ASUS_I006D:/ $ date
+Sat Oct  3 20:46:54 CEST 2026
+ASUS_I006D:/ $
+
+ASUS_I006D:/ $  ls -l /system/bin/*linux_utils 
+lrwxrwxrwx 1 root root 15 1970-01-20 14:55 /system/bin/chrt.linux_utils -> ../usr/bin/chrt
+lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/dmesg.linux_utils -> ../usr/bin/dmesg
+lrwxrwxrwx 1 root root 18 1970-01-20 14:55 /system/bin/losetup.linux_utils -> ../usr/bin/losetup
+lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/mount.linux_utils -> ../usr/bin/mount
+lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/swapon.linux_utils -> ../usr/bin/swapon
+lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/umount.linux_utils -> ../usr/bin/umount
+ASUS_I006D:/ $
+``` 
 
 ----
-**Source code**
+# Source code for the tools
 
 |  Tools |	Source |	Comment| 
 |---|---|---|
 |GNU BinUtils|	https://www.gnu.org/software/binutils/ | |
 |GNU Core utils|	https://github.com/coreutils/coreutils| |
 |GNU util-linux|	https://github.com/util-linux/util-linux/|	 |
+|avc2inject| https://github.com/bnsmb/Tools-for-Android/tree/main/avc2inject | | 
 |bat|	https://github.com/sharkdp/bat |	| 
 |bgrep|	https://github.com/tmbinc/bgrep |	|
 |bvi, bmore|	https://bvi.sourceforge.net/ |	 |
