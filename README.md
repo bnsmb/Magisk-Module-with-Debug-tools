@@ -17,100 +17,97 @@ The binaries in this GitHub repository are:
 | Executable | tpye | version | description |
 | ---| ---| ---| ---|
 |7zz_26.06|	binary|	26.06|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc<br>**7zz** is a symbolic link for this binary|
-|7zz_static_26.06|	binary|	26.06|compress or decompress files <br>	this is a statically linked binary |
+|7zz_static_26.06|	binary|	26.06|	this is a statically linked **7zz** binary |
 |ar|	binary|	BinUtils 2.45.50|create, modify, and extract from archives (*.a) |
 |as|	binary|	BinUtils 2.45.50 | an assembler |	
 |avc2inject| binary | 1.3.4 |a simple program to convert **avc: denied** messages for SELinux violations to magiskpolicy or inject-policy commands
 |bash|	binary|	5.2.37(3)| | This is a statically linked binary <br> The symbolic link in /system/bin for this bash binary is sbash.|
-|bat|	binary|	0.27.0|	a replacement for bat written in Rust|
+|bat|	binary|	0.27.0|	a replacement for **cat**|
 |bgrep|	binary|	0.3|	grep for binary files|	
 |bmore|	binary|	1.5.0| more for binary files |
-|bmore.1.5.0.static | binary | 1.5.0 |is the statically linked binary | 
+|bmore.1.5.0.static | binary | 1.5.0 |this is the statically linked binary | 
 |bpftool_5.16.0 |	binary|	5.16.0| | 
-|bpftool_static_5.16.0 | binary | 5.16.0 | is the statically linked binary |
+|bpftool_static_5.16.0 | binary | 5.16.0 | this is the statically linked binary |
 |btop| binary|	1.4.7 | btop can be used by any user. However, when <br>started by a non-root user, btop can not show network statistics |
 |bvi|	binary|	1.5.0| editor for binary files |
 |bvi-1.5.0.static | binary | 1.5.0 | this is a statically linked binary |
 |cfdisk|	binary|	util-linux 2.40| disk partition manager |
-|chcpu|	binary|	util-linux 2.40| |  
-|chrt|	binary|	util-linux 2.40| |
-|dmesg|	binary|	util-linux 2.40| |
-|dua|	binary|	3.1.1 | a replacement for du |
-|dust|	binary|	1.2.8| a replacement for du written in Rust |	
+|chcpu|	binary|	util-linux 2.40| Configure CPUs in a multi-processor system |  
+|chrt|	binary|	util-linux 2.40| Show or change the real-time scheduling attributes of a process |
+|dmesg|	binary|	util-linux 2.40| view kernel messages|
+|dua|	binary|	3.1.1 | a replacement for **du**  |
+|dust|	binary|	1.2.8| a replacement for **du** |	
 |enable_tmux_for_shell_user.sh|	script|	| the script uses the binary magiskpolicy <br>to enable socket access for the user shell	|
 |enosys|	binary|	util-linux 2.40|  |
-|eza|	binary|	0.23.5| a replacement for ls written in Rust<br> ll is a symbolic link to eza. |
-|fd|	binary|	10.5.0|	a replacement for find written in Rust | 
+|eza|	binary|	0.23.5| a replacement for **ls**<br> **ll** is a symbolic link to eza. |
+|fd|	binary|	10.5.0|	a replacement for **find**  | 
 |fdisk|	binary|	util-linux 2.32.81-4852| a disk partition manager |  |
-|file|	binary|	5.48|	detect the version of a file<br> the file binary was build with embedded magic db | 
-|fsck|	binary|	util-linux 2.40|	|	
+|file|	binary|	5.48|	detect the type of a file<br> the file binary was build with embedded magic db | 
+|fsck|	binary|	util-linux 2.40| file system check for ext* filesystems	|	
 |fsmon|	binary|	1.8.8|"Low level filesystem monitor utility for Linux, Android, <br>iOS and macOS."|
-|fuser|	binary|	22.14|	|
-|gdb_17.2_static|	binary | 	17.2|	GNU debugger <br> This is a statically linked binary |
-|gdb_18.1_static|	binary|	18.1|	GNU debugger  <br>d This is a statically linked binary |
+|fuser|	binary|	22.14|	Show which processes use the named files, sockets, or filesystems |
+|gdb_181.1 |	binary | 	18.1|	GNU debugger <br> **gdb** is a symbolic link for this binary |
+|gdb_18.1_static|	binary|	18.1|	GNU debugger <br>This is a statically linked binary |
 |gdisk|	binary|	1.0.3|	disk partition manager | 
 |hexcurse|	binary|	1.60.0|	a hex editor|	
 |hexdump|	binary|	20181221|	|
-|htop|	binary|	3.5.3 |	This is a statically linked binary; <br> the default config file for this binary is /data/local/tmp/etc/htoprc. |
-|inotifywait|	binary|	4.23.9.0|	"inotify-tools is a library and a set of command-line programs<br> providing a simple interface to inotify. "<br>see https://github.com/inotify-tools/inotify-tools |	
-|inotifywatch|	binary|	4.23.9.0|	"inotify-tools is a library and a set of command-line programs <br>providing a simple interface to inotify." <br>see https://github.com/inotify-tools/inotify-tools |	
+|htop|	binary|	3.5.3 |	better top<br>the default config file for this binary is <br>/data/local/tmp/etc/htoprc<br>This is a statically linked binary; |
+|inotifywait|	binary|	4.23.9.0|	Wait for a particular event on a file or set of files "<br>see https://github.com/inotify-tools/inotify-tools |	
+|inotifywatch|	binary|	4.23.9.0|	Gather filesystem usage statistics <br>see https://github.com/inotify-tools/inotify-tools |	
 |killall|	binary|	22.14|	|	
 |ld|	binary|	BinUtils 2.45.50 | a linker |
-|less|	binary|	661| a replacement for more |
+|less|	binary|	710 | a replacement for more |
 |lessecho|	binary|	1.15|	|
-|lesskey|	binary|	661|	|	
 |list_bind_mounts.sh|	script|	1.3.1| see [How to list bind mounts](http://bnsmb.de/My_HowTos_for_Android.html#How_to_list_bind_mounts) |	
-|losetup|	binary|	util-linux 2.40| this is a statically linked binary	|
-|nm|	binary|	BinUtils 2.45.50 |	|
-|lsblk|	binary|util-linux 2.40|	|	|
-|lsclocks|	binary|	util-linux 2.40|	|
-|lscpu|	binary|	util-linux 2.40|	|
-|lsipc|	binary|	util-linux 2.40| |	
-|lsirq|	binary|	util-linux 2.40| |
-|lsof|	binary|	4.99.4|	|	
-|ltrace|binary|	0.8.1|	"ltrace intercepts and records dynamic library calls which are<br> called by an executed process and the signals received by <br>that process.<br> It can also intercept and print the system calls<br> executed by the program."	<br>ltrace_static is a statically linked binary |
-|mount|	binary|	util-linux 2.40|this is a statically linked binary |
+|losetup|	binary|	util-linux 2.40| Associate a loopback device with a file, or show current file (if any) associated with a loop device<br>this is a statically linked binary	|
+|lsblk|	binary|util-linux 2.40|	List information about block devices |
+|lsclocks|	binary|	util-linux 2.40|	display system clocks |
+|lscpu|	binary|	util-linux 2.40|	Display information about the CPU architecture |
+|lsipc|	binary|	util-linux 2.40| Show information on IPC facilities |	
+|lsirq|	binary|	util-linux 2.40|Utility to display kernel interrupt information |
+|lsof|	binary|	4.99.4|	list open files |	
+|ltrace|binary|	0.8.1|	Trace library calls of a given program	<br>ltrace_static is a statically linked binary |
+|mount|	binary|	util-linux 2.40| mount filesystems <br>this is a statically linked binary |
 |mount_dynamic_partitions|	binary|	1.1.0| see [here](http://bnsmb.de/My_HowTos_for_Android.html#How_to_mount_the_root_filesystem__and_other_dynamic_partitions_in_Android_in_readwrite_mode) for details|
-|myfile |script| 1.0.0 | a wrapper script for file| 
-|myldd |script|	03.10.2026 2.2.1 |a wrapper script for ldd; <br>see [How to list the libraries needed by a binary](https://bnsmb.de/My_HowTos_for_Android.html#How_to_list_the_libraries_needed_by_a_binary) 
-|namei|	binary|	util-linux 2.40|	|
+|myfile |script| 1.0.0 | a wrapper script for **file**| 
+|myldd |script|	03.10.2026 2.2.1 |a wrapper script for **ldd**; <br>see [How to list the libraries needed by a binary](https://bnsmb.de/My_HowTos_for_Android.html#How_to_list_the_libraries_needed_by_a_binary) 
+|namei|	binary|	util-linux 2.40|	Follow a pathname until a terminal point is found |
 |nano|	binary|	9.3|	Visual editor<br>	this is a statically linked binary | 
 |ncat|	binary|	7.93|	swiss army knife for network connections|
-|ngrep|binary|	V1.49| a grep for network packages|	
-|nm|	binary|	BinUtils 2.45.50 |	|
-|nmon|binary|16t | | 
-|numfmt| binary|	Coreutils 9.12|	|	|
+|ngrep|binary|	V1.49| a grep for network packets |	
+|nm|	binary|	BinUtils 2.45.50 |	 List symbols in file(s) |
+|nmon|binary|16t | system monitor | 
+|numfmt| binary|	Coreutils 9.12|	format a number |
 |objdump|	binary|	BinUtils 2.45.50|	display information from object files|	
 |objcopy|	binary|	BinUtils 2.45.50 	| copy and translate object files|	
 |omnidiff|binary|0.7.0|enhanced diff command | 
 |pagemon|	binary|	0.02.06|	pagemon is a viewer for the memory|	
-|patchelf|	binary|	0.19.1 | | 	
+|patchelf|	binary|	0.19.1 | patch an executable | 	
 |pik| binary | 1.0.1-android | an interactive process killer <br> the original source code is here https://github.com/jacek-kurlit/pik |
-|pipesz|binary|	util-linux 2.40|	|	 
-|prlimit|	binary|	util-linux 2.40|  |	
+|prlimit|	binary|	util-linux 2.40|  Show or change the resource limits of a process |	
 |procps, etc|	binary|	3.3.17 | see the <a href="#procps">details below</a>	|  
-|procs|	binary|	0.14.12|	a replacement for ps written in Rust 	|
-|pstree|	binary|	22.14 |	|	
-|ranlib|binary|	BinUtils 2.45.50 | generate an index to an archive (*.a)	 |
+|procs|	binary|	0.14.12|	a replacement for **ps** 	|
+|pstree|	binary|	22.14 |	Display a tree of processes |	
+|ranlib|binary|	BinUtils 2.45.50 |  Generate an index to speed access to archives (*.a)	 |
 |readelf|	binary|	BinUtils 2.45.50 | display information about ELF files	|
-|rev|	binary|	util-linux 2.40|		|
+|rev|	binary|	util-linux 2.40|	Reverse lines characterwise	|
 |repgrep | binary | 0.17.1 | an interactive wrapper for ripgrep<br>rgr is a symbolic link to this binary
 |ripgrep|	binary|	16.0|	a better grep <br>rg is a symbolic link for ripgrep |
 |script|	binary|	util-linux 2.40|	copy STDOUT and STDERR of an CLI session to a file|	
 |sfdisk|	binary|	util-linux 2.40|	a disk partition manager 	|
 |sqlite3|	binary|	3.53.4|	|	
 |strace|	binary|	7.3|	trace system calls and signals|
-|strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files|
-|sudo|	script||wrapper script for "su -c "|	
-|swapon|	binary|	BinUtils 2.42.1|	| 	
+|strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files and executables |
+|sudo|	script||wrapper script for 'su -c "$@" '|	
+|swapon|	binary|	BinUtils 2.42.1|	Enable devices and files for paging and swapping | 	
 |tcpdump|	binary|	4.99.1|	dump traffic on a network | 
 |tmux|	binary|	3.8a|	screen multiplexer ; see the <a href="#tmux">details below</a> |
-|uname26|	binary|	util-linux 2.40|	|	
-|umount|	binary|	util-linux 2.40 |	this is a statically linked binary |
-|waitpid|	binary|	util-linux 2.40|	|
-|wipefs|	binary|	util-linux 2.40|	|
-|xcp|	binary|	0.24.8|	a companion for the cp command |
-|zramctl|	binary|	zramctl from util-linux 2.42.1 (android-1)|	|	see [this guide](http://bnsmb.de/My_HowTos_for_Android.html#How_to_use_a_compressed_zram_device_as_swap_device_in_Android) for the documentation for zramctl |
+|uname26|	binary|	util-linux 2.40|	Change the reported architecture and set personality flags |	
+|umount|	binary|	util-linux 2.40 |	umount a filesystem<br>this is a statically linked binary |
+|waitpid|	binary|	util-linux 2.40| wait until a process ends	|
+|wipefs|	binary|	util-linux 2.40|	Wipe signatures from a device |
+|xcp|	binary|	0.24.8|	a companion for the **cp** command |
+|zramctl|	binary|	zramctl from util-linux 2.42.1 (android-1)|	Set up and control zram devices <br> see [this guide](http://bnsmb.de/My_HowTos_for_Android.html#How_to_use_a_compressed_zram_device_as_swap_device_in_Android) for the documentation for zramctl |
 
 ## Notes
 
