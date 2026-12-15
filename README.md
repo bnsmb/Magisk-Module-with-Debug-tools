@@ -149,13 +149,14 @@ This "bug" is fixed in the **bash** executable in this Magisk module.
 
 The executables from **procps** are in the directory **/system/usr/procps-3.3.17** after installing the Magisk module:
 ```
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ date
-Sun Sep  6 10:07:40 AM CEST 2026
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+ASUS_I006D:/ $ date
+Tue Dec 15 13:53:37 CET 2026
+ASUS_I006D:/ $ 
 
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$ ls system/usr/procps-3.3.17/
+ASUS_I006D:/ $ ls /system/usr/procps-3.3.17/                                                                                                                                                                                 
 free  kill  pgrep  pidof  pkill  pmap  ps  pwait  pwdx  slabtop  sysctl  tload  top  uptime  vmstat  w  watch
-[xtrnaw7@t15g /data/develop/android/ModuleSrc/DebugTools]$
+ASUS_I006D:/ $ 
+ASUS_I006D:/ $ 
 ```
 
 ----
@@ -205,17 +206,17 @@ To use one of the binaries from **util-linux** package that is already part of t
 or the symbolic link with special name for the binary:
 ```
 ASUS_I006D:/ $ date
-Sat Oct  3 20:46:54 CEST 2026
-ASUS_I006D:/ $
-
-ASUS_I006D:/ $  ls -l /system/bin/*linux_utils 
-lrwxrwxrwx 1 root root 15 1970-01-20 14:55 /system/bin/chrt.linux_utils -> ../usr/bin/chrt
-lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/dmesg.linux_utils -> ../usr/bin/dmesg
-lrwxrwxrwx 1 root root 18 1970-01-20 14:55 /system/bin/losetup.linux_utils -> ../usr/bin/losetup
-lrwxrwxrwx 1 root root 16 1970-01-20 14:55 /system/bin/mount.linux_utils -> ../usr/bin/mount
-lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/swapon.linux_utils -> ../usr/bin/swapon
-lrwxrwxrwx 1 root root 17 1970-01-20 14:55 /system/bin/umount.linux_utils -> ../usr/bin/umount
-ASUS_I006D:/ $
+Tue Dec 15 14:00:34 CET 2026
+ASUS_I006D:/ $ 
+ASUS_I006D:/ $ ls -l /system/bin/*linux_utils
+lrwxrwxrwx 1 root root 15 1970-04-03 05:16 /system/bin/chrt.linux_utils -> ../usr/bin/chrt
+lrwxrwxrwx 1 root root 16 1970-04-03 05:16 /system/bin/dmesg.linux_utils -> ../usr/bin/dmesg
+lrwxrwxrwx 1 root root 15 1970-04-03 05:16 /system/bin/file.linux_utils -> ../usr/bin/file
+lrwxrwxrwx 1 root root 18 1970-04-03 05:16 /system/bin/losetup.linux_utils -> ../usr/bin/losetup
+lrwxrwxrwx 1 root root 16 1970-04-03 05:16 /system/bin/mount.linux_utils -> ../usr/bin/mount
+lrwxrwxrwx 1 root root 17 1970-04-03 05:16 /system/bin/swapon.linux_utils -> ../usr/bin/swapon
+lrwxrwxrwx 1 root root 17 1970-04-03 05:16 /system/bin/umount.linux_utils -> ../usr/bin/umount
+ASUS_I006D:/ $ 
 ``` 
 
 ----
