@@ -16,20 +16,20 @@ The binaries in this GitHub repository are:
 
 | Executable | tpye | version | description |
 | ---| ---| ---| ---|
-|7zz_26.06|	binary|	26.06|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc|7zz is a symbolic link this binary|
+|7zz_26.06|	binary|	26.06|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc<br>**7zz** is a symbolic link for this binary|
 |7zz_static_26.06|	binary|	26.06|compress or decompress files <br>	this is a statically linked binary |
 |ar|	binary|	BinUtils 2.45.50|create, modify, and extract from archives (*.a) |
 |as|	binary|	BinUtils 2.45.50 | an assembler |	
-|avc2inject| binary | 1.0.0 |a simple program to convert **avc: denied** messages for SELinux violations to magiskpolicy or inject-policy commands
+|avc2inject| binary | 1.3.4 |a simple program to convert **avc: denied** messages for SELinux violations to magiskpolicy or inject-policy commands
 |bash|	binary|	5.2.37(3)| | This is a statically linked binary <br> The symbolic link in /system/bin for this bash binary is sbash.|
 |bat|	binary|	0.27.0|	a replacement for bat written in Rust|
 |bgrep|	binary|	0.3|	grep for binary files|	
-|bmore-1.5.0|	binary|	1.5.0| more for binary files |
+|bmore|	binary|	1.5.0| more for binary files |
 |bmore.1.5.0.static | binary | 1.5.0 |is the statically linked binary | 
 |bpftool_5.16.0 |	binary|	5.16.0| | 
 |bpftool_static_5.16.0 | binary | 5.16.0 | is the statically linked binary |
 |btop| binary|	1.4.7 | btop can be used by any user. However, when <br>started by a non-root user, btop can not show network statistics |
-|bvi-1.5.0|	binary|	1.5.0| editor for binary files |
+|bvi|	binary|	1.5.0| editor for binary files |
 |bvi-1.5.0.static | binary | 1.5.0 | this is a statically linked binary |
 |cfdisk|	binary|	util-linux 2.40| disk partition manager |
 |chcpu|	binary|	util-linux 2.40| |  
@@ -39,15 +39,15 @@ The binaries in this GitHub repository are:
 |dust|	binary|	1.2.8| a replacement for du written in Rust |	
 |enable_tmux_for_shell_user.sh|	script|	| the script uses the binary magiskpolicy <br>to enable socket access for the user shell	|
 |enosys|	binary|	util-linux 2.40|  |
-|eza|	binary|	0.235| a replacement for ls written in Rust<br> ll is a symbolic link to eza. |
+|eza|	binary|	0.23.5| a replacement for ls written in Rust<br> ll is a symbolic link to eza. |
 |fd|	binary|	10.5.0|	a replacement for find written in Rust | 
 |fdisk|	binary|	util-linux 2.32.81-4852| a disk partition manager |  |
 |file|	binary|	5.48|	detect the version of a file<br> the file binary was build with embedded magic db | 
 |fsck|	binary|	util-linux 2.40|	|	
 |fsmon|	binary|	1.8.8|"Low level filesystem monitor utility for Linux, Android, <br>iOS and macOS."|
 |fuser|	binary|	22.14|	|
-|gdb_17.2_static|	binary 	17.2|	GNU debugger | This is a statically linked binary |
-|gdb_18.1_static|	binary|	18.1|	GNU debugger | This is a statically linked binary |
+|gdb_17.2_static|	binary | 	17.2|	GNU debugger <br> This is a statically linked binary |
+|gdb_18.1_static|	binary|	18.1|	GNU debugger  <br>d This is a statically linked binary |
 |gdisk|	binary|	1.0.3|	disk partition manager | 
 |hexcurse|	binary|	1.60.0|	a hex editor|	
 |hexdump|	binary|	20181221|	|
@@ -55,7 +55,7 @@ The binaries in this GitHub repository are:
 |inotifywait|	binary|	4.23.9.0|	"inotify-tools is a library and a set of command-line programs<br> providing a simple interface to inotify. "<br>see https://github.com/inotify-tools/inotify-tools |	
 |inotifywatch|	binary|	4.23.9.0|	"inotify-tools is a library and a set of command-line programs <br>providing a simple interface to inotify." <br>see https://github.com/inotify-tools/inotify-tools |	
 |killall|	binary|	22.14|	|	
-|ld|	binary|	BinUtils 2.45 | a linker |
+|ld|	binary|	BinUtils 2.45.50 | a linker |
 |less|	binary|	661| a replacement for more |
 |lessecho|	binary|	1.15|	|
 |lesskey|	binary|	661|	|	
@@ -77,7 +77,7 @@ The binaries in this GitHub repository are:
 |nano|	binary|	9.3|	Visual editor<br>	this is a statically linked binary | 
 |ncat|	binary|	7.93|	swiss army knife for network connections|
 |ngrep|binary|	V1.49| a grep for network packages|	
-|nm|	binary|	BinUtils 2.45 |	|
+|nm|	binary|	BinUtils 2.45.50 |	|
 |nmon|binary|16t | | 
 |numfmt| binary|	Coreutils 9.12|	|	|
 |objdump|	binary|	BinUtils 2.45.50|	display information from object files|	
@@ -94,12 +94,13 @@ The binaries in this GitHub repository are:
 |ranlib|binary|	BinUtils 2.45.50 | generate an index to an archive (*.a)	 |
 |readelf|	binary|	BinUtils 2.45.50 | display information about ELF files	|
 |rev|	binary|	util-linux 2.40|		|
+|repgrep | binary | 0.17.1 | an interactive wrapper for ripgrep<br>rgr is a symbolic link to this binary
 |ripgrep|	binary|	16.0|	a better grep <br>rg is a symbolic link for ripgrep |
 |script|	binary|	util-linux 2.40|	copy STDOUT and STDERR of an CLI session to a file|	
 |sfdisk|	binary|	util-linux 2.40|	a disk partition manager 	|
-|sqlite|	binary|	3.53.4|	|	
+|sqlite3|	binary|	3.53.4|	|	
 |strace|	binary|	7.3|	trace system calls and signals|
-|strip|	binary|	BinUtils 2.45.50 |	discard symbols and other data from object files|
+|strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files|
 |sudo|	script||wrapper script for "su -c "|	
 |swapon|	binary|	BinUtils 2.42.1|	| 	
 |tcpdump|	binary|	4.99.1|	dump traffic on a network | 
@@ -238,6 +239,7 @@ ASUS_I006D:/ $
 |procs|	https://github.com/dalance/procs |	|
 |procps|	https://sourceforge.net/projects/procps-ng | | 	
 |ptree, fuser, killall |	https://github.com/acg/psmisc|	|
+|repgrep| https://github.com/acheronfail/repgrep | | 
 |ripgrep| 	https://github.com/BurntSushi/ripgrep |	|
 |sqlite3|	https://www.sqlite.org/ |	|
 |strace|	https://strace.io | |  
