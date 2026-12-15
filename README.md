@@ -8,6 +8,8 @@ The binaries from the Magisk Module are installed in the directory **/system/usr
 
 To use one of the binaries from this repository without installing the Magisk module, download the binary from this repository and copy it to the phone into the directory **/data/local/tmp** or any other writable directory with execute permissions enabled.
 
+The changelog for the files in the repository is in the file <a href="./CHANGELOG">CHANGELOG</a>
+
 # Binaries and scripts in this repository and in the Magisk Module
 
 As of **15.12.2026** the repository contains these binaries and scripts:
