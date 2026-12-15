@@ -14,7 +14,7 @@ The changelog for the files in the repository is in the file <a href="./CHANGELO
 
 As of **15.12.2026** the repository contains these binaries and scripts:
 
-The binaries in this GitHub repository are:
+The binaries in this GitHub repository in the directory **system/usr/bin** are:
 
 | Executable | tpye | version | description |
 | ---| ---| ---| ---|
