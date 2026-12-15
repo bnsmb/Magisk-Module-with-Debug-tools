@@ -81,7 +81,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |mount|	binary|	util-linux 2.40| mount filesystems <br>this is a statically linked binary |
 |mount_dynamic_partitions|	binary|	1.1.0| see [here](http://bnsmb.de/My_HowTos_for_Android.html#How_to_mount_the_root_filesystem__and_other_dynamic_partitions_in_Android_in_readwrite_mode) for details|
 |myfile |script| 1.1.0 | a wrapper script for **file**| 
-|myldd |script|	03.10.2026 2.2.1 |a wrapper script for **ldd**; <br>see [How to list the libraries needed by a binary](https://bnsmb.de/My_HowTos_for_Android.html#How_to_list_the_libraries_needed_by_a_binary) 
+|myldd |script|	2.2.1 |a wrapper script for **ldd**; <br>see [How to list the libraries needed by a binary](https://bnsmb.de/My_HowTos_for_Android.html#How_to_list_the_libraries_needed_by_a_binary) 
 |namei|	binary|	util-linux 2.40|	Follow a pathname until a terminal point is found |
 |nano|	binary|	9.3|	Visual editor<br>	this is a statically linked binary | 
 |ncat|	binary|	7.93|	swiss army knife for network connections|
