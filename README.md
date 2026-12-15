@@ -3,6 +3,7 @@
 This repository contains the scripts and executables to trouble shoot issues in Android and all other necessary files for the Magisk module with **DebugTools**.
 
 The executables are compiled for Android on **arm64** CPUs. All binaries are either statically linked or dynamically linked for the standard Android libraries only.
+ The binaries should work in **Android 13** and newer versions; they may also work in older Android versions.
  
 The binaries from the Magisk Module are installed in the directory **/system/usr/bin** and for most of them there is a symbolic link in the directory **/system/bin**.
 
@@ -21,7 +22,7 @@ Or you fork this GitHub repository and use the GitHub Action "Release" to create
 
 As of **15.12.2026** the repository contains these binaries and scripts:
 
-The binaries in this GitHub repository in the directory **system/usr/bin** are:
+The binaries and scripts in this GitHub repository in the directory **system/usr/bin** are:
 
 | Executable | tpye | version | description |
 | ---| ---| ---| ---|
