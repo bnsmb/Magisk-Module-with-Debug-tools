@@ -10,7 +10,7 @@ To use one of the binaries from this repository without installing the Magisk mo
 
 # Binaries and scripts in this repository and in the Magisk Module
 
-As of **15.12.2026** the Magisk Module contains these binaries and scripts:
+As of **15.12.2026** the repository contains these binaries and scripts:
 
 The binaries in this GitHub repository are:
 
@@ -20,45 +20,46 @@ The binaries in this GitHub repository are:
 |7zz_static_26.06|	binary|	26.06|	this is a statically linked **7zz** binary |
 |ar|	binary|	BinUtils 2.45.50|create, modify, and extract from archives (*.a) |
 |as|	binary|	BinUtils 2.45.50 | an assembler |	
-|avc2inject| binary | 1.3.4 |a simple program to convert **avc: denied** messages for SELinux violations to magiskpolicy or inject-policy commands
-|bash|	binary|	5.2.37(3)| | This is a statically linked binary <br> The symbolic link in /system/bin for this bash binary is sbash.|
+|avc2inject| binary | 1.3.4 |a simple program to convert **avc: denied** messages for SELinux violations to **magiskpolicy** or **sepolicy-inject** commands
+|bash|	binary|	5.2.37(3)| see the <a href="#bash">details below</a><br> The symbolic link in **/system/bin** for this bash binary is **sbash**  <br> This is a statically linked binary |
 |bat|	binary|	0.27.0|	a replacement for **cat**|
 |bgrep|	binary|	0.3|	grep for binary files|	
 |bmore|	binary|	1.5.0| more for binary files |
 |bmore.1.5.0.static | binary | 1.5.0 |this is the statically linked binary | 
-|bpftool_5.16.0 |	binary|	5.16.0| | 
+|bpftool |	binary|	5.16.0| see [this guide](http://bnsmb.de/Compiling_programs_for_Android.html#mozTocId930714) for a usage example for **bpftool**| 
 |bpftool_static_5.16.0 | binary | 5.16.0 | this is the statically linked binary |
-|btop| binary|	1.4.7 | btop can be used by any user. However, when <br>started by a non-root user, btop can not show network statistics |
+|btop| binary|	1.4.7 | **btop** can be used by any user. However, when <br>started by a non-root user, **btop** can not show network statistics in Android |
 |bvi|	binary|	1.5.0| editor for binary files |
 |bvi-1.5.0.static | binary | 1.5.0 | this is a statically linked binary |
 |cfdisk|	binary|	util-linux 2.40| disk partition manager |
-|chcpu|	binary|	util-linux 2.40| Configure CPUs in a multi-processor system |  
-|chrt|	binary|	util-linux 2.40| Show or change the real-time scheduling attributes of a process |
+|chcpu|	binary|	util-linux 2.40| configure CPUs in a multi-processor system |  
+|chrt|	binary|	util-linux 2.40| show or change the real-time scheduling attributes of a process |
 |dmesg|	binary|	util-linux 2.40| view kernel messages|
 |dua|	binary|	3.1.1 | a replacement for **du**  |
 |dust|	binary|	1.2.8| a replacement for **du** |	
-|enable_tmux_for_shell_user.sh|	script|	| the script uses the binary magiskpolicy <br>to enable socket access for the user shell	|
+|enable_tmux_for_shell_user.sh|	script|	| the script uses the binary **magiskpolicy** <br>to enable socket access for the user shell	|
 |enosys|	binary|	util-linux 2.40|  |
-|eza|	binary|	0.23.5| a replacement for **ls**<br> **ll** is a symbolic link to eza. |
+|eza|	binary|	0.23.5| a replacement for **ls**<br> **ll** is a symbolic link to **eza** |
 |fd|	binary|	10.5.0|	a replacement for **find**  | 
 |fdisk|	binary|	util-linux 2.32.81-4852| a disk partition manager |  |
 |file|	binary|	5.48|	detect the type of a file<br> the file binary was build with embedded magic db | 
-|fsck|	binary|	util-linux 2.40| file system check for ext* filesystems	|	
-|fsmon|	binary|	1.8.8|"Low level filesystem monitor utility for Linux, Android, <br>iOS and macOS."|
-|fuser|	binary|	22.14|	Show which processes use the named files, sockets, or filesystems |
+|fsck|	binary|	util-linux 2.40| file system check for ext2/3/4 filesystems	|	
+|fsmon|	binary|	1.8.8|a low level filesystem monitor utility |
+|fuser|	binary|	22.14|	show which processes use the named files, sockets, or filesystems |
 |gdb_181.1 |	binary | 	18.1|	GNU debugger <br> **gdb** is a symbolic link for this binary |
 |gdb_18.1_static|	binary|	18.1|	GNU debugger <br>This is a statically linked binary |
 |gdisk|	binary|	1.0.3|	disk partition manager | 
 |hexcurse|	binary|	1.60.0|	a hex editor|	
 |hexdump|	binary|	20181221|	|
-|htop|	binary|	3.5.3 |	better top<br>the default config file for this binary is <br>/data/local/tmp/etc/htoprc<br>This is a statically linked binary; |
-|inotifywait|	binary|	4.23.9.0|	Wait for a particular event on a file or set of files "<br>see https://github.com/inotify-tools/inotify-tools |	
+|htop|	binary|	3.5.3 |	better **top**<br>the default config file for this binary is <br>/data/local/tmp/etc/htoprc<br>This is a statically linked binary; |
+|inotifywait|	binary|	4.23.9.0|	Wait for a particular event on a file or set of files <br>see https://github.com/inotify-tools/inotify-tools |	
 |inotifywatch|	binary|	4.23.9.0|	Gather filesystem usage statistics <br>see https://github.com/inotify-tools/inotify-tools |	
 |killall|	binary|	22.14|	|	
 |ld|	binary|	BinUtils 2.45.50 | a linker |
 |less|	binary|	710 | a replacement for more |
 |lessecho|	binary|	1.15|	|
 |list_bind_mounts.sh|	script|	1.3.1| see [How to list bind mounts](http://bnsmb.de/My_HowTos_for_Android.html#How_to_list_bind_mounts) |	
+|load_policy|binary|1.0.0|load the SELinux policy from a file |
 |losetup|	binary|	util-linux 2.40| Associate a loopback device with a file, or show current file (if any) associated with a loop device<br>this is a statically linked binary	|
 |lsblk|	binary|util-linux 2.40|	List information about block devices |
 |lsclocks|	binary|	util-linux 2.40|	display system clocks |
@@ -91,17 +92,18 @@ The binaries in this GitHub repository are:
 |ranlib|binary|	BinUtils 2.45.50 |  Generate an index to speed access to archives (*.a)	 |
 |readelf|	binary|	BinUtils 2.45.50 | display information about ELF files	|
 |rev|	binary|	util-linux 2.40|	Reverse lines characterwise	|
-|repgrep | binary | 0.17.1 | an interactive wrapper for ripgrep<br>rgr is a symbolic link to this binary
-|ripgrep|	binary|	16.0|	a better grep <br>rg is a symbolic link for ripgrep |
+|repgrep | binary | 0.17.1 | an interactive wrapper for **ripgrep**<br>**rgr** is a symbolic link to this binary
+|ripgrep|	binary|	16.0|	a better **grep** <br>**rg** is a symbolic link for **ripgrep** |
 |script|	binary|	util-linux 2.40|	copy STDOUT and STDERR of an CLI session to a file|	
 |sfdisk|	binary|	util-linux 2.40|	a disk partition manager 	|
-|sqlite3|	binary|	3.53.4|	|	
+|sqlite3|	binary|	3.53.4|	process sqlite3 databases |	
 |strace|	binary|	7.3|	trace system calls and signals|
 |strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files and executables |
 |sudo|	script||wrapper script for 'su -c "$@" '|	
 |swapon|	binary|	BinUtils 2.42.1|	Enable devices and files for paging and swapping | 	
 |tcpdump|	binary|	4.99.1|	dump traffic on a network | 
 |tmux|	binary|	3.8a|	screen multiplexer ; see the <a href="#tmux">details below</a> |
+|tmux_3.8a_static | 3.8a | statically linked **tmux** binary |
 |uname26|	binary|	util-linux 2.40|	Change the reported architecture and set personality flags |	
 |umount|	binary|	util-linux 2.40 |	umount a filesystem<br>this is a statically linked binary |
 |waitpid|	binary|	util-linux 2.40| wait until a process ends	|
@@ -120,9 +122,25 @@ Tools for troubleshooting network issues are available in the [Magisk Module wit
 
 Further scripts for maintaining Android are available in the [Magisk Module with my scripts](http://bnsmb.de/Magisk_Modules.html#Documentation_for_the_Magisk_Module_with_my_scripts).
 
+Another GitHub repository with binaries for Android is [https://github.com/bnsmb/binaries-for-Android](https://github.com/bnsmb/binaries-for-Android/)
+
 -----
 
 # Details for some of the tools
+
+----
+## bash
+
+<a name=bash></a>
+
+In most bash binaries for Android I know file permission tests like
+```
+[ -x /bin/sh ] && echo "execution permission is set"
+[ -r /bin/sh ] && echo "read permission is set"
+```
+do not work for non-root users for some files (the tests work if **bash** is executed by the **root** user).
+
+This "bug" is fixed in the **bash** executable in this Magisk module.
 
 ----
 ## procs
@@ -223,6 +241,7 @@ ASUS_I006D:/ $
 |hexcurse|	https://github.com/LonnyGomes/hexcurse | |
 |hexdump|	https://github.com/wahern/hexdump |	|
 |htop|	https://github.com/htop-dev/htop | |
+|load_policy | https://github.com/bnsmb/Tools-for-Android/tree/main/load_policy | | 
 |ltrace|	https://gitlab.com/cespedes/ltrace |  |
 |inotifywait, inotifywatch|	https://github.com/inotify-tools/inotify-tools | |
 |mount_dynamic_partitions|	https://github.com/bnsmb/parse-android-dynparts-for-Android | 	|
@@ -243,5 +262,5 @@ ASUS_I006D:/ $
 |tcpdump|	https://www.tcpdump.org/ |  |
 |tmux|	https://github.com/tmux/tmux/wiki |	|
 |xcp |	https://github.com/tarka/xcp | | 	
-| zramctl | https://github.com/bnsmb/Tools-for-Android/tree/main/zramctl | | 
+|zramctl | https://github.com/bnsmb/Tools-for-Android/tree/main/zramctl | | 
 
