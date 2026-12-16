@@ -20,7 +20,7 @@ Or you fork this GitHub repository and use the GitHub Action "Release" to create
 
 # Binaries and scripts in this repository and in the Magisk Module
 
-As of **15.12.2026** the repository contains these binaries and scripts:
+As of **16.12.2026** the repository contains these binaries and scripts:
 
 The binaries and scripts in this GitHub repository in the directory **system/usr/bin** are:
 
@@ -65,6 +65,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |inotifywait|	binary|	4.23.9.0|	Wait for a particular event on a file or set of files <br>see https://github.com/inotify-tools/inotify-tools |	
 |inotifywatch|	binary|	4.23.9.0|	Gather filesystem usage statistics <br>see https://github.com/inotify-tools/inotify-tools |	
 |killall|	binary|	22.14|	|	
+|knife | binary | 1.8.3 | a disassembler| 
 |ld|	binary|	BinUtils 2.45.50 | a linker |
 |less|	binary|	710 | a replacement for more |
 |lessecho|	binary|	1.15|	|
@@ -252,6 +253,7 @@ ASUS_I006D:/ $
 |hexcurse|	https://github.com/LonnyGomes/hexcurse | |
 |hexdump|	https://github.com/wahern/hexdump |	|
 |htop|	https://github.com/htop-dev/htop | |
+|knife| https://github.com/bl4ckr0ss3/knife | | 
 |load_policy | https://github.com/bnsmb/Tools-for-Android/tree/main/load_policy | | 
 |ltrace|	https://gitlab.com/cespedes/ltrace |  |
 |inotifywait, inotifywatch|	https://github.com/inotify-tools/inotify-tools | |
