@@ -227,7 +227,7 @@ ASUS_I006D:/data/local/tmp/develop/lsof-4.99.4 $
    updated strace to version 7.2
    added file 5.48 with embedded magic db
 
-  16.12.2026 9.3.4.20 /bs
+  18.12.2026 9.3.4.20 /bs
    created a GitHub repository for the contents of this Magisk Module:
 
      https://github.com/bnsmb/Magisk-Module-with-Debug-toools
@@ -247,4 +247,5 @@ ASUS_I006D:/data/local/tmp/develop/lsof-4.99.4 $
    added a dynamically linked gdb 18.1 binary
    removed pipesz
    added knife 1.8.3 
+   updated tcpdump to version 4.99.7
 

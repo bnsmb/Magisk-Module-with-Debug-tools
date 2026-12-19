@@ -112,7 +112,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |strip|	binary|	BinUtils 2.40 |	discard symbols and other data from object files and executables |
 |sudo|	script||wrapper script for 'su -c [command]'|	
 |swapon|	binary|	BinUtils 2.42.1|	Enable devices and files for paging and swapping | 	
-|tcpdump|	binary|	4.99.1|	dump traffic on a network | 
+|tcpdump|	binary|	4.99.7|	dump traffic on a network | 
 |tmux|	binary|	3.8a|	screen multiplexer ; see the <a href="#tmux">details below</a> |
 |tmux_3.8a_static | 3.8a | statically linked **tmux** binary |
 |uname26|	binary|	util-linux 2.40|	Change the reported architecture and set personality flags |	
