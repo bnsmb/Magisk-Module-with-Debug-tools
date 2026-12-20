@@ -15,7 +15,7 @@ The ZIP file with the Magisk Module is on the release page, the filename is **De
 
 To create a ZIP file with the Magisk Module you can also download the repository and execute the script **create_zip.sh** in the directory with the files from this repository.
 
-Or you fork this GitHub repository and use the GitHub Action "Release" to create a new release
+Or you fork this GitHub repository and use the GitHub Action "**Release**" to create a new release
 
 
 # Binaries and scripts in this repository and in the Magisk Module
@@ -24,7 +24,7 @@ As of **16.12.2026** the repository contains these binaries and scripts:
 
 The binaries and scripts in this GitHub repository in the directory **system/usr/bin** are:
 
-| Executable | tpye | version | description |
+| executable | tpye | version | description |
 | ---| ---| ---| ---|
 |7zz_26.06|	binary|	26.06|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc<br>**7zz** is a symbolic link for this binary|
 |7zz_static_26.06|	binary|	26.06|	this is a statically linked **7zz** binary |
