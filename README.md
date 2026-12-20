@@ -129,7 +129,8 @@ Keep in mind, that **statically linked binaries** in Android can NOT use hostnam
 
 
 
-Tools for troubleshooting network issues are available in the [Magisk Module with Network Tools](http://bnsmb.de/Magisk_Modules.html#Documentation_for_the_Magisk_Module_with_the_network_tools).
+Tools for troubleshooting network issues are available in the [Magisk Module with Network Tools](https://github.com/bnsmb/Magisk-Module-with-network-tools/).
+
 
 Further scripts for maintaining Android are available in the [Magisk Module with my scripts](http://bnsmb.de/Magisk_Modules.html#Documentation_for_the_Magisk_Module_with_my_scripts).
 
