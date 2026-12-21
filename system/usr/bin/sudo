@@ -1,7 +1,7 @@
 # dummy sudo for Android
 #
 if [ ! -z $1 ] ; then
-  if [ 0$( magisk -V ) -ge 31100 ] ; then
+  if [ 0$( magisk -V ) -ge 29000 ] ; then
     su -i -c "$@"
   else
     su - -c "$@"
