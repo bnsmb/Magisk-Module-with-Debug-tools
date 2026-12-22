@@ -228,25 +228,26 @@ ASUS_I006D:/data/local/tmp/develop/lsof-4.99.4 $
    added file 5.48 with embedded magic db
 
   21.12.2026 9.3.4.20 /bs
-   created a GitHub repository for the contents of this Magisk Module:
-
-     https://github.com/bnsmb/Magisk-Module-with-Debug-toools
-
    added omnidiff 0.7.0
    added the script myfile (a wrapper script for file)
    updated tmux to version 3.8a
    added nmon version 16t
-   updated strace to vesion 7.3
-   updated dua to vesion 3.1.1
+   updated strace to version 7.3
+   updated dua to version 3.1.1
    updated bat to version 0.27.0
    updated dust to version 1.2.8
    updated ripgrep to version 16.0.0
    added repgrep 0.17.1
-   updated less to version 710 (lesskey is not used with this version of less anymore)
+   updated less to version 710 and removed lesskey (lesskey is not used with this version of less anymore)
    removed gdb 17.2
    added a dynamically linked gdb 18.1 binary
    removed pipesz
    added knife 1.8.3 
    updated tcpdump to version 4.99.7
    updated the script sudo
+   created a GitHub repository with the contents of this Magisk Module:
+
+     https://github.com/bnsmb/Magisk-Module-with-Debug-toools
+
+
 
