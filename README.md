@@ -117,6 +117,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |tmux_3.8a_static | 3.8a | statically linked **tmux** binary |
 |uname26|	binary|	util-linux 2.40|	Change the reported architecture and set personality flags |	
 |umount|	binary|	util-linux 2.40 |	umount a filesystem<br>this is a statically linked binary |
+|vim | binary  | 9.2.1588 | |
 |waitpid|	binary|	util-linux 2.40| wait until a process ends	|
 |wipefs|	binary|	util-linux 2.40|	Wipe signatures from a device |
 |xcp|	binary|	0.24.8|	a companion for the **cp** command |
@@ -275,6 +276,7 @@ ASUS_I006D:/ $
 |strace|	https://strace.io | |  
 |tcpdump|	https://www.tcpdump.org/ |  |
 |tmux|	https://github.com/tmux/tmux/wiki |	|
+|vim | https://vim.org | | 
 |xcp |	https://github.com/tarka/xcp | | 	
 |zramctl | https://github.com/bnsmb/Tools-for-Android/tree/main/zramctl | | 
 
