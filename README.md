@@ -190,7 +190,7 @@ An example config file for **tmux** is : **/system/etc/example_tmux.conf**
 **tmux** is dynamically linked (but only for the standard Android OS libraries); **tmux_3.5a_static** is a statically linked tmux binary. 
 Note that hostname resolution via DNS does not work in **tmux** session if the statically linked tmux binary is used.
 
-see also the description in the repository with binaries for Android on arm64 CPUs:
+This **tmux** binary uses default values for the mandatory environment variables -- see the description for **tmux** in the repository with binaries for Android on **arm64** CPUs for the details:
 
 https://github.com/bnsmb/binaries-for-Android#tmux
 
