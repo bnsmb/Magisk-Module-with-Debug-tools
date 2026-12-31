@@ -186,26 +186,14 @@ To manually correct the SELinux policy the script **enable_tmux_for_shell_user.s
 
 An example config file for **tmux** is : **/system/etc/example_tmux.conf**
 
-Note that the SELinux policy changes are NOT necessary for running **tmux** as application user (e.g. in a Termux shell or other local shells) but you must change the socket path to a directory writable by the user in the other shell e.g.
-```
-tmux -S $PWD/tumx_socket
-```
-
-The **tmux** binary in this Magisk Module searches the config files in this order:
-```
-/system/etc/tmux.conf
-~/.tmux.conf
-$XDG_CONFIG_HOME/tmux/tmux.conf
-~/.config/tmux/tmux.conf
-```
-
-The **tmux** binary creates the sockets in 
-
-**/data/local/tmp/**
-
 
 **tmux** is dynamically linked (but only for the standard Android OS libraries); **tmux_3.5a_static** is a statically linked tmux binary. 
 Note that hostname resolution via DNS does not work in **tmux** session if the statically linked tmux binary is used.
+
+see also the description in the repository with binaries for Android on arm64 CPUs:
+
+https://github.com/bnsmb/binaries-for-Android#tmux
+
 
 ----
 ## util-linux
