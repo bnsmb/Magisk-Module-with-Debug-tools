@@ -20,14 +20,14 @@ Or you fork this GitHub repository and use the GitHub Action "**Release**" to cr
 
 # Binaries and scripts in this repository and in the Magisk Module
 
-As of **30.12.2026** the repository contains these binaries and scripts:
+As of **31.12.2026** the repository contains these binaries and scripts:
 
 The binaries and scripts in this GitHub repository in the directory **system/usr/bin** are:
 
 | executable | tpye | version | description |
 | ---| ---| ---| ---|
-|7zz_26.06|	binary|	26.06|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc<br>**7zz** is a symbolic link for this binary|
-|7zz_static_26.06|	binary|	26.06|	this is a statically linked **7zz** binary |
+|7zz_26.07|	binary|	26.07|compress or decompress files<br> supports most archive formats,<br> rpm files, filesystem images, executables, etc<br>**7zz** is a symbolic link for this binary|
+|7zz_static_26.07|	binary|	26.07|	this is a statically linked **7zz** binary |
 |ar|	binary|	BinUtils 2.45.50|create, modify, and extract from archives (*.a) |
 |as|	binary|	BinUtils 2.45.50 | an assembler |	
 |avc2inject| binary | 1.3.4 |a simple program to convert **avc: denied** messages for SELinux violations to **magiskpolicy** or **sepolicy-inject** commands
