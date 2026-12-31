@@ -20,7 +20,7 @@ Or you fork this GitHub repository and use the GitHub Action "**Release**" to cr
 
 # Binaries and scripts in this repository and in the Magisk Module
 
-As of **16.12.2026** the repository contains these binaries and scripts:
+As of **30.12.2026** the repository contains these binaries and scripts:
 
 The binaries and scripts in this GitHub repository in the directory **system/usr/bin** are:
 
@@ -84,7 +84,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |myfile |script| 1.1.0 | a wrapper script for **file**| 
 |myldd |script|	2.2.1 |a wrapper script for **ldd**; <br>see [How to list the libraries needed by a binary](https://bnsmb.de/My_HowTos_for_Android.html#How_to_list_the_libraries_needed_by_a_binary) 
 |namei|	binary|	util-linux 2.40|	Follow a pathname until a terminal point is found |
-|nano|	binary|	9.3|	Visual editor<br>	this is a statically linked binary | 
+|nano|	binary|	9.4|	Visual editor<br>	this is a statically linked binary | 
 |ncat|	binary|	7.93|	swiss army knife for network connections|
 |ngrep|binary|	V1.49| a grep for network packets |	
 |nm|	binary|	BinUtils 2.45.50 |	 List symbols in file(s) |
@@ -113,7 +113,7 @@ The binaries and scripts in this GitHub repository in the directory **system/usr
 |sudo|	script||wrapper script for 'su -c [command]'|	
 |swapon|	binary|	BinUtils 2.42.1|	Enable devices and files for paging and swapping | 	
 |tcpdump|	binary|	4.99.7|	dump traffic on a network | 
-|tmux|	binary|	3.8a|	screen multiplexer ; see the <a href="#tmux">details below</a> |
+|tmux|	binary|	3.8b for Android |	screen multiplexer ; see the <a href="#tmux">details below</a> |
 |tmux_3.8a_static | 3.8a | statically linked **tmux** binary |
 |uname26|	binary|	util-linux 2.40|	Change the reported architecture and set personality flags |	
 |umount|	binary|	util-linux 2.40 |	umount a filesystem<br>this is a statically linked binary |
