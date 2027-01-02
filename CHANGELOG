@@ -249,10 +249,11 @@ ASUS_I006D:/data/local/tmp/develop/lsof-4.99.4 $
 
      https://github.com/bnsmb/Magisk-Module-with-Debug-toools
 
-  31.12.2026 9.3.4.21_beta 
+  02.01.2027 9.3.4.21_beta 
    updated nano to version 9.4
    updated tmux to version 3.8b_for_Android
    updated 7zz to version 26.07
+   the gdb now supports colors again
 
 
 
